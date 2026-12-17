@@ -4,7 +4,7 @@
 
 ♡ It's Miiw! I'm usually talking to my friends or offtab.. I will always get back to u dearies !! ♡♡ [ mostly on pg srvr!! <3 ]
 
-♡ I'm in love with adventure games n junkkk! im hyprsxual! <3
+♡ I'm in love with adventure games n junkkk! <3
 
 ♡ huzzahh !! 
 
